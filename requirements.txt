@@ -1,0 +1,35 @@
+# Dépendances pour le scraping de tennis
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Base de données
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+
+# Configuration et logging
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
+# Envoi d'emails
+# smtplib est inclus dans Python par défaut
+
+# Utilitaires
+pandas>=2.0.0
+numpy>=1.24.0
+python-dateutil>=2.8.0
+
+# Planification des tâches
+schedule>=1.2.0
+APScheduler>=3.10.0
+
+# Monitoring et alertes
+sentry-sdk>=1.38.0
+
+# Tests
+pytest>=7.4.0
+pytest-mock>=3.12.0
+
+# Selenium pour le scraping dynamique
+selenium>=4.15.0
+webdriver-manager>=4.0.0 

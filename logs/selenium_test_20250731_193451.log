@@ -1,0 +1,71 @@
+2025-07-31 19:34:51,743 - utils.database_manager - INFO - Pool de connexions PostgreSQL initialisé avec succès
+2025-07-31 19:34:52,118 - WDM - INFO - ====== WebDriver manager ======
+2025-07-31 19:34:52,647 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-31 19:34:52,674 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-31 19:34:52,710 - WDM - INFO - Driver [C:\Users\Admin\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-31 19:34:53,690 - scrapers.tennis_scraper - INFO - Driver Selenium initialisé avec optimisations de performance
+2025-07-31 19:36:58,019 - scrapers.tennis_scraper - INFO - Récupéré 24 matchs récents
+2025-07-31 19:37:06,141 - scrapers.tennis_scraper - INFO - Récupéré 23 stats saisonnières
+2025-07-31 19:37:10,999 - scrapers.tennis_scraper - INFO - Récupéré 24 stats par surface
+2025-07-31 19:37:17,204 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:37:17,208 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:37:17,285 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:37:17,289 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2020
+2025-07-31 19:37:17,364 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:37:17,368 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:37:17,443 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:37:17,447 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:37:17,523 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:37:17,527 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:37:17,606 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:37:17,610 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:37:17,705 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:37:17,709 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:37:17,793 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:37:17,797 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:37:17,877 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:37:17,881 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2015
+2025-07-31 19:37:17,959 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2010
+2025-07-31 19:37:17,963 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:37:18,040 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2007
+2025-07-31 19:37:18,044 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:37:18,122 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:37:18,126 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:37:18,204 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2005
+2025-07-31 19:37:18,208 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2018
+2025-07-31 19:37:18,290 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2005
+2025-07-31 19:37:18,294 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2018
+2025-07-31 19:37:18,372 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:37:18,376 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:37:18,412 - scrapers.tennis_scraper - INFO - Récupéré 15 head-to-head
+2025-07-31 19:37:18,414 - __main__ - INFO - 
+============================================================
+2025-07-31 19:37:18,415 - __main__ - INFO - ============================================================
+2025-07-31 19:37:18,417 - __main__ - INFO - 
+2025-07-31 19:37:18,421 - __main__ - INFO - 
+2025-07-31 19:37:18,422 - __main__ - INFO -    Date: 2025-06-30
+2025-07-31 19:37:18,422 - __main__ - INFO -    Tournoi: Wimbledon
+2025-07-31 19:37:18,422 - __main__ - INFO -    Surface: Grass
+2025-07-31 19:37:18,422 - __main__ - INFO -    Adversaire: Jannik Sinner
+2025-07-31 19:37:18,422 - __main__ - INFO -    Résultat: L
+2025-07-31 19:37:18,423 - __main__ - INFO -    Score: 6-3 6-3 6-4
+2025-07-31 19:37:18,423 - __main__ - INFO -    Année: 2025.0
+2025-07-31 19:37:18,424 - __main__ - INFO -    Matchs: 32.0
+2025-07-31 19:37:18,424 - __main__ - INFO -    Victoires: 24.0
+2025-07-31 19:37:18,424 - __main__ - INFO -    Défaites: 8.0
+2025-07-31 19:37:18,424 - __main__ - INFO -    % Victoires: 75.0%
+2025-07-31 19:37:18,425 - __main__ - INFO -    Surface: 30-Jun-2025
+2025-07-31 19:37:18,425 - __main__ - INFO -    Matchs: None
+2025-07-31 19:37:18,425 - __main__ - INFO -    Victoires: None
+2025-07-31 19:37:18,425 - __main__ - INFO -    Défaites: None
+2025-07-31 19:37:18,425 - __main__ - INFO -    % Victoires: 6.0%
+2025-07-31 19:37:18,426 - __main__ - INFO -    Adversaire: 60
+2025-07-31 19:37:18,426 - __main__ - INFO -    Rencontres: None
+2025-07-31 19:37:18,426 - __main__ - INFO -    Victoires: 31.0
+2025-07-31 19:37:18,426 - __main__ - INFO -    Défaites: 29.0
+2025-07-31 19:37:18,426 - __main__ - INFO -    % Victoires: 51.7%
+2025-07-31 19:37:18,427 - __main__ - INFO - 
+============================================================
+2025-07-31 19:37:18,429 - __main__ - INFO - ============================================================
+2025-07-31 19:37:18,430 - utils.database_manager - INFO - Pool de connexions PostgreSQL fermé
+2025-07-31 19:37:20,529 - scrapers.tennis_scraper - INFO - Nettoyage des ressources terminé

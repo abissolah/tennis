@@ -1,0 +1,173 @@
+# Configuration du scraper de tennis
+# =====================================
+
+# Configuration de la base de données
+database:
+  host: localhost
+  port: 5432
+  name: tennis_stats
+  user: postgres
+  password: madjer5915
+  schema: public
+
+# Configuration des URLs de scraping
+urls:
+  atp_players: "https://tennisabstract.com/reports/atp_elo_ratings.html"
+  wta_players: "https://tennisabstract.com/reports/wta_elo_ratings.html"
+  base_url: "https://tennisabstract.com"
+
+# Configuration des alertes email
+email_alerts:
+  enabled: true
+  smtp_server: smtp.gmail.com
+  smtp_port: 587
+  smtp_username: ab.issolah@gmail.com
+  smtp_password: uzuv sqyy wdii jqpj
+  from_email: ab.issolah@gmail.com
+  to_emails:
+    - ab.issolah@gmail.com
+  subject_prefix: "[TENNIS SCRAPER]"
+  
+  # Types d'alertes configurables
+  alert_types:
+    site_unavailable: true
+    html_structure_changed: true
+    scraping_failed: true
+    database_error: true
+    no_new_data: false  # Désactivé par défaut pour éviter le spam
+    
+  # Seuils pour les alertes
+  thresholds:
+    consecutive_failures: 3
+    response_timeout: 30  # secondes
+    max_retries: 5
+
+# Configuration du scraping
+scraping:
+  # Délais et timeouts optimisés pour les performances
+  request_delay: 0.1  # secondes entre les requêtes (réduit pour améliorer les performances)
+  page_timeout: 10  # secondes (réduit pour accélérer)
+  max_retries: 1  # réduit pour éviter les délais trop longs
+  
+  # User agents pour éviter la détection
+  user_agents:
+    - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    - "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  
+  # Configuration Selenium optimisée
+  selenium:
+    headless: true
+    disable_images: true
+    disable_javascript: false  # Garder JS pour les données dynamiques
+    page_load_timeout: 15  # réduit pour accélérer
+    implicit_wait: 1  # réduit pour accélérer
+    window_size: "1920,1080"
+    
+  # Sélecteurs CSS pour la détection de changements HTML
+  selectors:
+    player_table: "#reportable"
+    player_name: "td:nth-child(2) a"
+    elo_rank: "td:nth-child(1)"
+    age: "td:nth-child(3)"
+    elo_rating: "td:nth-child(4)"
+    atp_rank: "td:nth-child(5)"
+    log_diff: "td:nth-child(6)"
+    
+    # Sélecteurs pour les pages de détails des joueurs (mis à jour)
+    player_info:
+      plays: ".player-info .plays"
+      coached_by: ".player-info .coached-by"
+    
+    # Sélecteurs Selenium pour les tableaux de statistiques (plus robustes)
+    recent_results: 
+      - "table#matches"
+      - "table.matches"
+      - "table[class*='match']"
+      - "//table[.//th[contains(text(), 'Date') or contains(text(), 'Tournament')]]"
+    
+    season_stats:
+      - "table[class*='season']"
+      - "table[class*='year']"
+      - "table[class*='stats']"
+      - "//table[.//th[contains(text(), 'Year') or contains(text(), 'Season')]]"
+      - "//table[.//th[contains(text(), 'Matches') or contains(text(), 'Wins')]]"
+    
+    surface_stats:
+      - "table[class*='surface']"
+      - "table[class*='court']"
+      - "//table[.//th[contains(text(), 'Surface') or contains(text(), 'Court')]]"
+      - "//table[.//th[contains(text(), 'Hard') or contains(text(), 'Clay') or contains(text(), 'Grass')]]"
+    
+    head_to_head:
+      - "table[class*='h2h']"
+      - "table[class*='head']"
+      - "table[class*='opponent']"
+      - "//table[.//th[contains(text(), 'Opponent') or contains(text(), 'H2H')]]"
+      - "//table[.//th[contains(text(), 'Meetings') or contains(text(), 'Wins')]]"
+
+# Configuration du logging
+logging:
+  level: INFO
+  file: logs/tennis_scraper.log
+  max_size: 10MB
+  backup_count: 5
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Configuration de la planification
+scheduling:
+  # Mise à jour quotidienne à 2h du matin
+  daily_update: "02:00"
+  
+  # Vérification de santé toutes les heures
+  health_check: "*/60"
+  
+  # Nettoyage des logs hebdomadaire
+  log_cleanup: "sunday 03:00"
+
+# Configuration du monitoring
+monitoring:
+  # Métriques à surveiller
+  metrics:
+    - players_scraped
+    - matches_scraped
+    - errors_count
+    - response_time
+    - database_operations
+  
+  # Seuils d'alerte pour les métriques
+  thresholds:
+    min_players_scraped: 100
+    max_error_rate: 0.1  # 10%
+    max_response_time: 10  # secondes
+
+# Configuration des données
+data:
+  # Limite le nombre de joueurs à scraper (pour les tests)
+  max_players_per_gender: 1000
+  
+  # Filtres pour les données
+  filters:
+    min_matches: 5  # Minimum de matchs pour inclure un joueur
+    min_elo_rating: 1000  # Rating ELO minimum
+    
+  # Mise à jour incrémentale
+  incremental_update: true
+  last_update_check: true
+
+# Configuration de l'API
+api:
+  # API keys autorisées (liste des clés valides)
+  api_keys:
+    - "tennis_api_key_2024_dev"
+    - "tennis_api_key_2024_prod"
+    - "tennis_api_key_test"
+  
+  # Exiger une API key (true = obligatoire, false = optionnelle en développement)
+  api_key_required: true
+  
+  # Limites de taux (rate limiting)
+  rate_limiting:
+    requests_per_minute: 100
+    requests_per_hour: 1000
+    burst_limit: 20 

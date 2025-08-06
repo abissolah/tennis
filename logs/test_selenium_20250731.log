@@ -1,0 +1,194 @@
+2025-07-31 19:40:01,912 - __main__ - INFO - Début des tests de scraping Selenium
+2025-07-31 19:40:02,063 - utils.database_manager - INFO - Pool de connexions PostgreSQL initialisé avec succès
+2025-07-31 19:40:02,063 - __main__ - INFO - Début du test avec Novak Djokovic
+2025-07-31 19:40:02,064 - __main__ - INFO - URL: https://tennisabstract.com/cgi-bin/player.cgi?p=NovakDjokovic
+2025-07-31 19:40:02,439 - WDM - INFO - ====== WebDriver manager ======
+2025-07-31 19:40:02,980 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-31 19:40:03,007 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-31 19:40:03,037 - WDM - INFO - Driver [C:\Users\Admin\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-31 19:40:04,017 - scrapers.tennis_scraper - INFO - Driver Selenium initialisé avec optimisations de performance
+2025-07-31 19:42:08,254 - scrapers.tennis_scraper - INFO - Récupéré 24 matchs récents
+2025-07-31 19:42:16,383 - scrapers.tennis_scraper - INFO - Récupéré 23 stats saisonnières
+2025-07-31 19:42:21,293 - scrapers.tennis_scraper - INFO - Récupéré 24 stats par surface
+2025-07-31 19:42:27,468 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:42:27,472 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:42:27,546 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:42:27,550 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2020
+2025-07-31 19:42:27,623 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:42:27,627 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:42:27,701 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:42:27,705 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:42:27,779 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:42:27,783 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:42:27,856 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:42:27,860 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:42:27,934 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:42:27,938 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:42:28,012 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:42:28,016 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:42:28,091 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:42:28,095 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2015
+2025-07-31 19:42:28,168 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2010
+2025-07-31 19:42:28,172 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:42:28,246 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2007
+2025-07-31 19:42:28,250 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:42:28,323 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:42:28,327 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:42:28,401 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2005
+2025-07-31 19:42:28,404 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2018
+2025-07-31 19:42:28,482 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2005
+2025-07-31 19:42:28,486 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2018
+2025-07-31 19:42:28,560 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:42:28,564 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:42:28,598 - scrapers.tennis_scraper - INFO - Récupéré 15 head-to-head
+2025-07-31 19:42:28,599 - __main__ - INFO - === RÉSULTATS DU SCRAPING ===
+2025-07-31 19:42:28,599 - __main__ - INFO - Joueur: Novak Djokovic
+2025-07-31 19:42:28,599 - __main__ - INFO - Main dominante: right
+2025-07-31 19:42:28,599 - __main__ - INFO - Entraîneur: Non trouvé
+2025-07-31 19:42:28,599 - __main__ - INFO - Matchs récents récupérés: 24
+2025-07-31 19:42:28,599 - __main__ - INFO - Premier match: {'player_id': 0, 'match_date': datetime.date(2025, 6, 30), 'tournament': 'Wimbledon', 'surface': 'Grass', 'round': 'SF', 'opponent_name': 'Jannik Sinner', 'result': 'L', 'score': '6-3 6-3 6-4', 'dominance_ratio': 0.55, 'ace_ratio': 13.0, 'double_fault_ratio': 0.0, 'first_serve_won_ratio': 77.4, 'second_serve_won_ratio': 16.7, 'break_points_saved': 50.0, 'match_time': '1:55'}
+2025-07-31 19:42:28,599 - __main__ - INFO - Stats saisonnières récupérées: 23
+2025-07-31 19:42:28,599 - __main__ - INFO - Première stat saisonnière: {'player_id': 0, 'year': 2025.0, 'matches_played': 32.0, 'wins': 24.0, 'losses': 8.0, 'win_percentage': 75.0, 'sets_won': None, 'sets_lost': 71.1, 'set_percentage': None, 'games_won': 58.0, 'games_lost': None, 'game_percentage': 43.8, 'tiebreaks_won': 32.0, 'tiebreaks_lost': 87.5, 'tiebreak_percentage': 27.8, 'hold_percentage': 9.9, 'break_percentage': 2.3, 'ace_percentage': 67.6, 'double_fault_percentage': 76.4, 'first_serve_percentage': 54.0, 'second_serve_percentage': 69.2, 'service_points_won': 40.5, 'return_points_won': 54.3, 'total_points_won': 1.31, 'dominance_ratio': None}
+2025-07-31 19:42:28,600 - __main__ - INFO - Stats par surface récupérées: 24
+2025-07-31 19:42:28,600 - __main__ - INFO - Première stat de surface: {'player_id': 0, 'surface': '30-Jun-2025', 'matches_played': None, 'wins': None, 'losses': None, 'win_percentage': 6.0, 'sets_won': 1.0, 'sets_lost': 1.6, 'set_percentage': None}
+2025-07-31 19:42:28,600 - __main__ - INFO - Head-to-head récupérés: 15
+2025-07-31 19:42:28,600 - __main__ - INFO - Premier H2H: {'player_id': 0, 'opponent_name': '60', 'meetings': None, 'wins': 31.0, 'losses': 29.0, 'win_percentage': 51.7, 'tiebreaks_played': 19.0, 'tiebreaks_won': 9.0, 'tiebreaks_lost': 10.0, 'tiebreak_percentage': 47.4, 'first_meeting': None, 'last_meeting': None, 'dominance_ratio': 59.0, 'ace_percentage': 1.04, 'double_fault_percentage': 6.2, 'first_serve_in': 2.1, 'first_serve_percentage': 65.8, 'second_serve_percentage': 67.6, 'service_points_won': 51.9, 'return_points_won': 62.3, 'break_points_saved_percentage': 39.4, 'break_points_converted_percentage': 56.7}
+2025-07-31 19:42:28,602 - utils.database_manager - INFO - Pool de connexions PostgreSQL fermé
+2025-07-31 19:42:30,702 - scrapers.tennis_scraper - INFO - Nettoyage des ressources terminé
+2025-07-31 19:42:30,845 - utils.database_manager - INFO - Pool de connexions PostgreSQL initialisé avec succès
+2025-07-31 19:42:30,845 - __main__ - INFO - 
+=== TEST 1/3: Novak Djokovic ===
+2025-07-31 19:42:31,090 - WDM - INFO - ====== WebDriver manager ======
+2025-07-31 19:42:31,610 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-31 19:42:31,638 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-31 19:42:31,673 - WDM - INFO - Driver [C:\Users\Admin\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-31 19:42:32,630 - scrapers.tennis_scraper - INFO - Driver Selenium initialisé avec optimisations de performance
+2025-07-31 19:44:36,601 - scrapers.tennis_scraper - INFO - Récupéré 24 matchs récents
+2025-07-31 19:44:44,707 - scrapers.tennis_scraper - INFO - Récupéré 23 stats saisonnières
+2025-07-31 19:44:49,518 - scrapers.tennis_scraper - INFO - Récupéré 24 stats par surface
+2025-07-31 19:44:55,718 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:44:55,722 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:44:55,797 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:44:55,801 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2020
+2025-07-31 19:44:55,875 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2006
+2025-07-31 19:44:55,879 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:44:55,952 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:44:55,956 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:44:56,030 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:44:56,034 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:44:56,107 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:44:56,111 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:44:56,185 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:44:56,189 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:44:56,263 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2008
+2025-07-31 19:44:56,266 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:44:56,342 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2004
+2025-07-31 19:44:56,346 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2015
+2025-07-31 19:44:56,420 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2010
+2025-07-31 19:44:56,424 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:44:56,499 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2007
+2025-07-31 19:44:56,502 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:44:56,576 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:44:56,580 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:44:56,654 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2005
+2025-07-31 19:44:56,658 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2018
+2025-07-31 19:44:56,736 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2005
+2025-07-31 19:44:56,740 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2018
+2025-07-31 19:44:56,814 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2017
+2025-07-31 19:44:56,818 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:44:56,853 - scrapers.tennis_scraper - INFO - Récupéré 15 head-to-head
+2025-07-31 19:44:56,853 - __main__ - INFO - Résultats pour Novak Djokovic:
+2025-07-31 19:44:56,853 - __main__ - INFO -   - Matchs: 24
+2025-07-31 19:44:56,853 - __main__ - INFO -   - Stats saisonnières: 23
+2025-07-31 19:44:56,853 - __main__ - INFO -   - Stats surface: 24
+2025-07-31 19:44:56,854 - __main__ - INFO -   - H2H: 15
+2025-07-31 19:44:56,854 - __main__ - INFO -   - Total: 86
+2025-07-31 19:44:58,855 - __main__ - INFO - 
+=== TEST 2/3: Carlos Alcaraz ===
+2025-07-31 19:47:02,033 - scrapers.tennis_scraper - INFO - Récupéré 25 matchs récents
+2025-07-31 19:47:08,775 - scrapers.tennis_scraper - INFO - Récupéré 7 stats saisonnières
+2025-07-31 19:47:13,649 - scrapers.tennis_scraper - INFO - Récupéré 25 stats par surface
+2025-07-31 19:47:19,780 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:47:19,784 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:19,865 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:47:19,869 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:47:19,945 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2020
+2025-07-31 19:47:19,949 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,025 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:47:20,029 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,106 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:47:20,110 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:47:20,187 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:47:20,191 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,267 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:47:20,271 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,347 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:47:20,351 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:47:20,428 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:47:20,432 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:47:20,510 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:47:20,514 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,591 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:47:20,595 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,671 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:47:20,675 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:47:20,756 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:47:20,760 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,837 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:47:20,841 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,917 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:47:20,921 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:47:20,956 - scrapers.tennis_scraper - INFO - Récupéré 15 head-to-head
+2025-07-31 19:47:20,957 - __main__ - INFO - Résultats pour Carlos Alcaraz:
+2025-07-31 19:47:20,957 - __main__ - INFO -   - Matchs: 25
+2025-07-31 19:47:20,957 - __main__ - INFO -   - Stats saisonnières: 7
+2025-07-31 19:47:20,957 - __main__ - INFO -   - Stats surface: 25
+2025-07-31 19:47:20,957 - __main__ - INFO -   - H2H: 15
+2025-07-31 19:47:20,957 - __main__ - INFO -   - Total: 72
+2025-07-31 19:47:22,958 - __main__ - INFO - 
+=== TEST 3/3: Iga Swiatek ===
+2025-07-31 19:49:26,537 - scrapers.tennis_scraper - INFO - Récupéré 21 matchs récents
+2025-07-31 19:49:33,449 - scrapers.tennis_scraper - INFO - Récupéré 9 stats saisonnières
+2025-07-31 19:49:38,246 - scrapers.tennis_scraper - INFO - Récupéré 21 stats par surface
+2025-07-31 19:49:44,481 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:44,485 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:44,558 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:44,562 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:44,636 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:49:44,640 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:44,714 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:44,718 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:44,792 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:44,796 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:44,877 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2022
+2025-07-31 19:49:44,881 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:44,955 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:44,959 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:45,033 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:49:45,037 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:45,110 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:49:45,114 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:45,188 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:45,192 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:45,266 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:45,270 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2024
+2025-07-31 19:49:45,344 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:49:45,348 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2023
+2025-07-31 19:49:45,421 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2021
+2025-07-31 19:49:45,425 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:45,499 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2020
+2025-07-31 19:49:45,502 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:45,576 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2019
+2025-07-31 19:49:45,580 - scrapers.tennis_scraper - WARNING - Format de date non reconnu: 2025
+2025-07-31 19:49:45,617 - scrapers.tennis_scraper - INFO - Récupéré 15 head-to-head
+2025-07-31 19:49:45,617 - __main__ - INFO - Résultats pour Iga Swiatek:
+2025-07-31 19:49:45,617 - __main__ - INFO -   - Matchs: 21
+2025-07-31 19:49:45,617 - __main__ - INFO -   - Stats saisonnières: 9
+2025-07-31 19:49:45,617 - __main__ - INFO -   - Stats surface: 21
+2025-07-31 19:49:45,618 - __main__ - INFO -   - H2H: 15
+2025-07-31 19:49:45,618 - __main__ - INFO -   - Total: 66
+2025-07-31 19:49:47,618 - utils.database_manager - INFO - Pool de connexions PostgreSQL fermé
+2025-07-31 19:49:49,726 - scrapers.tennis_scraper - INFO - Nettoyage des ressources terminé
+2025-07-31 19:49:49,726 - __main__ - INFO - 
+=== RÉSUMÉ DES TESTS ===
+2025-07-31 19:49:49,729 - __main__ - INFO - Tests terminés

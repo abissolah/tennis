@@ -1,0 +1,26 @@
+2025-08-01 09:10:32,477 - __main__ - INFO - Démarrage du script de correction de la base de données
+2025-08-01 09:10:32,508 - utils.database_manager - INFO - Pool de connexions PostgreSQL initialisé avec succès
+2025-08-01 09:10:32,509 - __main__ - INFO - Connexion à la base de données établie
+2025-08-01 09:10:32,509 - __main__ - INFO - Correction des valeurs year NULL...
+2025-08-01 09:10:32,511 - root - ERROR - Erreur lors de la correction des valeurs year NULL: 0
+2025-08-01 09:10:32,511 - __main__ - ERROR - Échec de la correction des valeurs year NULL
+2025-08-01 09:11:34,856 - __main__ - INFO - Démarrage du script de correction de la base de données
+2025-08-01 09:11:34,893 - utils.database_manager - INFO - Pool de connexions PostgreSQL initialisé avec succès
+2025-08-01 09:11:34,893 - __main__ - INFO - Connexion à la base de données établie
+2025-08-01 09:11:34,893 - __main__ - INFO - Correction des valeurs year NULL...
+2025-08-01 09:11:34,896 - root - INFO - Aucun enregistrement avec year NULL trouvé
+2025-08-01 09:11:34,896 - __main__ - INFO - Correction terminée: 0 enregistrements supprimés
+2025-08-01 09:11:34,896 - __main__ - INFO - Ajout de la contrainte de validation year...
+2025-08-01 09:11:34,904 - utils.database_manager - ERROR - Erreur de base de données: no results to fetch
+2025-08-01 09:11:34,904 - root - ERROR - Erreur lors de l'ajout de la contrainte: no results to fetch
+2025-08-01 09:11:34,904 - __main__ - ERROR - Échec de l'ajout de la contrainte
+2025-08-01 09:13:13,474 - __main__ - INFO - Démarrage du script de correction de la base de données
+2025-08-01 09:13:13,507 - utils.database_manager - INFO - Pool de connexions PostgreSQL initialisé avec succès
+2025-08-01 09:13:13,507 - __main__ - INFO - Connexion à la base de données établie
+2025-08-01 09:13:13,507 - __main__ - INFO - Correction des valeurs year NULL...
+2025-08-01 09:13:13,509 - root - INFO - Aucun enregistrement avec year NULL trouvé
+2025-08-01 09:13:13,509 - __main__ - INFO - Correction terminée: 0 enregistrements supprimés
+2025-08-01 09:13:13,509 - __main__ - INFO - Ajout de la contrainte de validation year...
+2025-08-01 09:13:13,517 - root - INFO - Contrainte de validation year ajoutée avec succès
+2025-08-01 09:13:13,517 - __main__ - INFO - Contrainte de validation ajoutée avec succès
+2025-08-01 09:13:13,517 - __main__ - INFO - Script de correction terminé avec succès
